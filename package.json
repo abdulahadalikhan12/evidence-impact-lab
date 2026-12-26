@@ -1,0 +1,14 @@
+{
+  "name": "evidence-impact-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "A synthetic, revision-aware evaluator for requirement-to-evidence links.",
+  "scripts": {
+    "test": "node --test",
+    "audit": "node cli.mjs audit",
+    "benchmark": "node cli.mjs benchmark",
+    "start": "node server.mjs"
+  }
+}
